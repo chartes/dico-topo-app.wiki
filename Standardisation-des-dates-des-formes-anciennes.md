@@ -5,7 +5,7 @@ L’objectif est de standardiser ces dates pour permettre leur indexation (filtr
 
 Ces dates d’historiens précèdent souvent le calendrier grégorien, parfois l’ère chrétienne ; elles peuvent être approximatives, voire incertaines.  
 
-Cette page tentent de définir des moyens de normaliser aussi finement que possible ces dates :
+Cette page tente de définir des moyens de normaliser aussi finement que possible ces dates :
 
 1. en base (`place_old_label.text_date`) ;
 2. pour l’indexation (Elasticsearch) ;
