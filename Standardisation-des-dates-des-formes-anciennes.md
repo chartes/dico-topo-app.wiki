@@ -142,7 +142,7 @@ NB. SN, OC : on pourrait simplifier un peu, non ?
 
 |DT01|base|commentaire|Elasticsearch|Linked Places|
 |----|----|-----------|-------------|-------------|
-|`an x`|`1802~`|ISO 8601|||
+|`an x`|`1802~`|EDTF|||
 
 
 ## À clarifier…
