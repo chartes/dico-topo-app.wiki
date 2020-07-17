@@ -28,7 +28,7 @@ NB4. Pour l’indexation Elasticsearch, on ne retient que l’année. Autrement 
 
 
 |DT01|base|commentaire|Elasticsearch|Linked Places|
-|-------|--------|-------|----------|-------------|
+|----|----|-----------|-------------|-------------|
 |`2 juin 1768`|`1768-06-02`|ISO 8601|`1768`|`"when": {"timespans": [{"start": {"in": "1768-06-02"}}]}`|
 |`6 déc. 1770`|`1770-12-06`|ISO 8601|`1770`|`"when": {"timespans": [{"start": {"in": "1770-12-06"}}]}`|
 |`1427`|`1427`|ISO 8601 + *agreement*|`1427`|`"when": {"timespans": [{"start": {"in": "1427"}}]}`|
@@ -53,7 +53,7 @@ NB. Certaines de ces dates résistent à la standardisation automatique car elle
 
 
 |DT01|base|commentaire|Elasticsearch|Linked Places|
-|-------|----|--------|-------------|-------------|
+|----|----|-----------|-------------|-------------|
 |`1750 environ`|`1750~`|EDTF||`"when": {"timespans": [{"start": {"in": "1750~"}}]}`|
 |`1250 environ`|`1250~`|EDTF + *agreement*||`"when": {"timespans": [{"start": {"in": "1250~"}}]}`|
 |`853 environ`|`0853~`|EDTF + *agreement*||`"when": {"timespans": [{"start": {"in": "0853~"}}]}`|
@@ -75,7 +75,7 @@ NB. Certaines de ces dates résistent à la standardisation automatique car elle
 Idem, des problèmes éventuels de normalisation de ces dates dans la source.
 
 |DT01|base|commentaire|Elasticsearch|Linked Places|
-|-------|----|--------|-------------|-------------|
+|----|----|-----------|-------------|-------------|
 |`1744-1750`|`1744/1750`|ISO 8601||`"when": {"timespans": [{"start": {"in": "1744"}, "end": {"in": "1750"}}]}`|
 |`1266-67`|`1266/1267`|ISO 8601 + *agreement*||`"when": {"timespans": [{"start": {"in": "1266"}, "end": {"in": "1267"}}]}`|
 |`994-1032`|`0994/1032`|ISO 8601 + *agreement*||`"when": {"timespans": [{"start": {"in": "0994"}, "end": {"in": "1032"}}]}`|
@@ -88,7 +88,7 @@ Idem, des problèmes éventuels de normalisation de ces dates dans la source.
 NB. La mention "siècle" n’est pas toujours inscrite (cf 3<sup>e</sup> cas).
 
 |DT01|base|commentaire|Elasticsearch|Linked Places|
-|-------|----|--------|-------------|-------------|
+|----|----|-----------|-------------|-------------|
 |`xviiie siècle`|`17`|ISO 8601||`"when": {"timespans": [{"start": {"in": "17"}}]}`|
 |`xiiie siècle`|`12`|ISO 8601 + *agreement*|||
 |`viie`|`6`|ISO 8601 + *agreement*|||
@@ -111,9 +111,36 @@ Linked Places à préciser ? Ajouter une période ?
 
 
 |DT01|base|commentaire|Elasticsearch|Linked Places|
-|-------|----|--------|-------------|-------------|
+|----|----|-----------|-------------|-------------|
 |`fin du xviiie siècle`|`1775~/1799~`|EDTF||
 |`xiie siècle environ`|`11~`|EDTF + *agreement*||
+
+
+## Calendrier républicain
+
+Certaines dates sont exprimées dans le [calendrier républicain](https://fr.wikipedia.org/wiki/Calendrier_r%C3%A9publicain).
+Une année du calendrier républicain étant à cheval sur deux années grégoriennes, on standardise avec un intervalle :
+
+|républicain|grégorien|
+|-----------|---------|
+|an I|`1792/1793`|
+|an II|`1793/1794`|
+|an III|`1794/1795`|
+|an IV|`1795/1796`|
+|an V|`1796/1797`|
+|an VI|`1797/1798`|
+|an VII|`1798/1799`|
+|an VIII|`1799/1800`|
+|an IX|`1800/1801`|
+|an X|`1801/1802`|
+|an XI|`1802/1803`|
+|an XII|`1803/1804`|
+|an XIII|`1804/1805`|
+|an XIV|`1805/1806`|
+
+|DT01|base|commentaire|Elasticsearch|Linked Places|
+|----|----|-----------|-------------|-------------|
+|`an x`|`1800/1801`|ISO 8601|||
 
 
 ## À clarifier…
@@ -124,7 +151,6 @@ Linked Places à préciser ? Ajouter une période ?
 |`an x`|Calendrier révolutionnaire ?|
 |`an xiii`|*Idem*|
 |`ans x-xiii`|*Idem*|
-|`2325 environ`|erreur manifeste|
 |`1020-1072 (?)`|approximation ou/et incertitude ? portée ?|
 |`163.`|décennie ?|
 |`nomin. 235 environ après J.-C.`|?|
