@@ -150,9 +150,6 @@ NB. SN, OC : on pourrait simplifier un peu, non ?
 
 |DT01|Question|
 |-------|--------|
-|`an x`|Calendrier révolutionnaire ?|
-|`an xiii`|*Idem*|
-|`ans x-xiii`|*Idem*|
 |`1020-1072 (?)`|approximation ou/et incertitude ? portée ?|
 |`163.`|décennie ?|
 |`nomin. 235 environ après J.-C.`|?|
