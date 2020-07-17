@@ -119,24 +119,26 @@ Linked Places à préciser ? Ajouter une période ?
 ## Calendrier républicain
 
 Certaines dates sont exprimées dans le [calendrier républicain](https://fr.wikipedia.org/wiki/Calendrier_r%C3%A9publicain).
-Une année du calendrier républicain étant à cheval sur deux années grégoriennes, on standardise avec un intervalle :
+Une année du calendrier républicain étant à cheval sur deux années grégoriennes, on standardise avec un intervalle approximatif :
 
 |républicain|grégorien|
 |-----------|---------|
-|an I|`1792/1793`|
-|an II|`1793/1794`|
-|an III|`1794/1795`|
-|an IV|`1795/1796`|
-|an V|`1796/1797`|
-|an VI|`1797/1798`|
-|an VII|`1798/1799`|
-|an VIII|`1799/1800`|
-|an IX|`1800/1801`|
-|an X|`1801/1802`|
-|an XI|`1802/1803`|
-|an XII|`1803/1804`|
-|an XIII|`1804/1805`|
-|an XIV|`1805/1806`|
+|an I|`1792-09~/1793-08~`|
+|an II|`1793-09~/1794-08~`|
+|an III|`1794-09~/1795-08~`|
+|an IV|`1795-09~/1796-08~`|
+|an V|`1796-09~/1797-08~`|
+|an VI|`1797-09~/1798-08~`|
+|an VII|`1798-09~/1799-08~`|
+|an VIII|`1799-09~/1800-08~`|
+|an IX|`1800-09~/1801-08~`|
+|an X|`1801-09~/1802-08~`|
+|an XI|`1802-09~/1803-08~`|
+|an XII|`1803-09~/1804-08~`|
+|an XIII|`1804-09~/1805-08~`|
+|an XIV|`1805-09~/1806-08~`|
+
+NB. SN, OC : on pourrait simplifier un peu, non ?
 
 |DT01|base|commentaire|Elasticsearch|Linked Places|
 |----|----|-----------|-------------|-------------|
